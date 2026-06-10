@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandboard en el Médano Blanco - Sechura</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <div id="contenedor-juego" style="position: relative; width: 800px; height: 600px; margin: 0 auto;">
+        
+        <div id="pantalla-inicio" class="pantalla-overlay">
+            <h1>Sandboard en el Médano Blanco</h1>
+            <p>Costumbres y Deportes Extremos de Sechura, Piura</p>
+            <button id="btn-iniciar">Iniciar Aventura</button>
+        </div>
+
+        <canvas id="canvasJuego" width="800" height="600"></canvas>
+
+        <div id="formulario-record" style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: rgba(0,0,0,0.9); padding: 30px; border: 3px solid #ffff33; border-radius: 12px; text-align: center; color: white; z-index: 1000; box-shadow: 0px 4px 20px rgba(0,0,0,0.8); width: 450px;">
+            <h2 style="color: #ffff33; margin-top: 0; font-family: Arial; font-size: 26px;">🏆 ¡REGISTRA TU RÉCORD! 🏆</h2>
+            
+            <p id="txt-resumen-partida" style="font-size: 18px; font-family: Arial; margin-bottom: 20px; color: #fff;"></p>
+            
+            <label for="nombre_jugador" style="display: block; margin-bottom: 12px; font-size: 16px; font-family: Arial;">
+                Ingresa tu Nombre para el Registro de Piura:
+            </label>
+            
+            <input type="text" id="nombre_jugador" maxlength="50" required placeholder="Ej. Juan Pérez" 
+                   style="padding: 12px; width: 80%; font-size: 16px; border-radius: 6px; border: none; margin-bottom: 20px; text-align: center;">
+            
+            <button id="btn-guardar-db" style="padding: 12px 25px; font-size: 18px; font-weight: bold; background-color: #28a745; color: white; border: none; border-radius: 6px; cursor: pointer; display: block; margin: 0 auto; transition: background 0.3s;">
+                Guardar Récord
+            </button>
+        </div>
+
+    </div>
+
+    <script src="js/juego.js"></script>
+</body>
+</html>
